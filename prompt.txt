@@ -1,0 +1,10 @@
+Scene-Locked: The Milo Animation Formula
+
+Write a reusable animation formula for "Milo" (an orange cat) —
+a prompt template, a workflow, the tool chain and its settings,
+and a scene-by-scene application to Milo the Orange Cat and the
+Rain Lantern, from the first rainy street to the lantern's glow.
+The formula must stay on the story, lock the cat's design, sound
+design and look across scenes, give workflow and settings concrete
+enough to follow, and lift visual quality.
+Program writes the formula (1-1000 chars) to /output/entry.txt.
